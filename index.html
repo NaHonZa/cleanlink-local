@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="CleanLink Local — Privacy Policy (English / 한국어). No data collection, no network requests, zero site access. Contact: elegant.lies.k@gmail.com">
+<meta name="robots" content="index,follow">
+<title>Privacy Policy — CleanLink Local (Chrome Extension)</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d9488'/%3E%3Cpath d='M20 32a10 10 0 0 1 10-10h4M44 32a10 10 0 0 1-10 10h-4' stroke='%23fff' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3Cpath d='M22 46L42 18' stroke='%23fbbf24' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#f4f7fb; --card:#ffffff; --ink:#101828; --ink-2:#344054; --muted:#667085; --line:#e3e8f0;
+    --teal:#0d9488; --teal-2:#14b8a6; --teal-soft:#e8fbf7; --navy:#0b1224; --navy-2:#111b36; --amber:#b45309; --amber-soft:#fff7e6;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR",Roboto,Helvetica,Arial,sans-serif;
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.68;-webkit-font-smoothing:antialiased}
+  a{color:var(--teal);text-underline-offset:3px}
+  a:hover{color:#0f766e}
+  .wrap{max-width:920px;margin:0 auto;padding:0 20px}
+
+  header.hero{background:
+      radial-gradient(520px 260px at 92% -10%, rgba(20,184,166,.32), transparent 70%),
+      radial-gradient(420px 240px at 0% 110%, rgba(99,102,241,.24), transparent 70%),
+      linear-gradient(160deg,#0b1328 0%,#0a1020 60%,#070c18 100%);
+    color:#eaf1fb;padding:44px 0 34px;border-bottom:1px solid #1c2a47}
+  .brandline{display:flex;align-items:center;gap:14px}
+  .brandline img{width:52px;height:52px;border-radius:12px;display:block;box-shadow:0 10px 24px rgba(20,184,166,.30),0 0 0 1px rgba(255,255,255,.12)}
+  .brandline .bn{font-size:24px;font-weight:800;letter-spacing:-.2px;line-height:1.15}
+  .brandline .bs{font-size:12.5px;letter-spacing:1.2px;text-transform:uppercase;color:#5eead4;margin-top:3px;font-weight:700}
+  h1{margin:22px 0 8px;font-size:36px;line-height:1.2;letter-spacing:-.8px;color:#f6faff}
+  h1 span{color:#5eead4}
+  .lead{margin:0;color:#a7b6cf;font-size:15.5px;max-width:720px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+  .chip{font-size:12.5px;font-weight:700;padding:5px 12px;border-radius:999px;border:1px solid rgba(148,163,184,.32);color:#cbd5e1;background:rgba(15,23,42,.5)}
+  .chip.ok{color:#a7f3d0;border-color:rgba(94,234,212,.42);background:rgba(20,184,166,.12)}
+  .chip.warn{color:#fde68a;border-color:rgba(251,191,36,.42);background:rgba(245,158,11,.10)}
+  .langnav{display:flex;gap:8px;margin-top:22px}
+  .langnav a{display:inline-block;font-size:13.5px;font-weight:800;padding:7px 14px;border-radius:9px;text-decoration:none;border:1px solid rgba(94,234,212,.40);color:#99f6e4;background:rgba(20,184,166,.10)}
+  .langnav a:hover{background:rgba(20,184,166,.22);color:#ccfbf1}
+
+  main{padding:30px 0 56px}
+  .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:22px}
+  .fact{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:0 1px 2px rgba(16,24,40,.04)}
+  .fact .k{font-size:12px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;color:var(--muted)}
+  .fact .v{font-size:18px;font-weight:800;color:var(--ink);margin-top:2px}
+  .fact .v.teal{color:var(--teal)}
+  .fact .d{font-size:12.5px;color:var(--muted);margin-top:2px}
+
+  section.doc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 28px 22px;margin-top:18px;box-shadow:0 1px 2px rgba(16,24,40,.04)}
+  section.doc h2{display:flex;align-items:center;gap:10px;margin:24px 0 10px;font-size:21px;letter-spacing:-.3px;line-height:1.3;color:#101828}
+  section.doc h2:first-of-type{margin-top:0}
+  section.doc h2 .num{flex:0 0 auto;display:inline-flex;width:28px;height:28px;border-radius:9px;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#042f2e;background:linear-gradient(135deg,#5eead4,#14b8a6)}
+  section.doc h3{margin:18px 0 6px;font-size:16px;color:#1d2939}
+  section.doc p{margin:0 0 10px;color:var(--ink-2)}
+  section.doc p:last-child{margin-bottom:0}
+  section.doc ul{margin:6px 0 12px;padding-left:22px;color:var(--ink-2)}
+  section.doc li{margin:4px 0}
+  code{font-family:var(--mono);font-size:.88em;background:#eef2f7;border:1px solid #dfe6ef;border-radius:6px;padding:1px 6px;color:#0f3d3a;white-space:nowrap}
+  .callout{margin:12px 0;padding:12px 14px;border-radius:12px;border:1px solid #b8e9df;background:var(--teal-soft);color:#0b4f47;font-size:14.5px}
+  .callout b{color:#064e3b}
+  .callout.amber{border-color:#f6d58a;background:var(--amber-soft);color:#7a4405}
+  .callout.amber b{color:#5c3404}
+  table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:14.5px}
+  th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:12.5px;letter-spacing:.4px;text-transform:uppercase;color:#475467;background:#f8fafc;border-bottom:1px solid #dfe6ef}
+  tbody tr:last-child td{border-bottom:0}
+  td code{white-space:normal;word-break:break-word}
+  .sep{height:1px;background:var(--line);margin:30px 0 4px}
+  .kicker{display:inline-flex;align-items:center;gap:8px;margin:6px 0 2px;font-size:12.5px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:var(--teal)}
+  .kicker::before{content:"";width:22px;height:2px;background:var(--teal);border-radius:2px}
+  .updated{font-size:13.5px;color:var(--muted);margin:0 0 14px}
+  .contact{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:8px;padding:14px 16px;border-radius:12px;background:#0b1328;color:#e2ecfb}
+  .contact a{color:#5eead4;font-weight:800;font-size:17px}
+  footer.foot{padding:22px 0 40px;color:var(--muted);font-size:13px;text-align:center}
+  footer.foot .top{display:inline-block;margin-bottom:10px;font-weight:700}
+
+  @media (max-width:720px){
+    h1{font-size:28px}
+    .facts{grid-template-columns:1fr 1fr}
+    section.doc{padding:20px 16px 16px}
+    table{font-size:13px}
+    th,td{padding:8px 8px}
+  }
+  @media (max-width:460px){ .facts{grid-template-columns:1fr} }
+  @media print{
+    header.hero{background:#0b1328 !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    section.doc{box-shadow:none;break-inside:avoid}
+    .langnav{display:none}
+  }
+</style>
+</head>
+<body id="top">
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brandline">
+      <img src="data:image/png;base64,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" alt="CleanLink Local icon" width="52" height="52">
+      <div>
+        <div class="bn">CleanLink Local</div>
+        <div class="bs">Tracking Link Cleaner · Chrome Extension</div>
+      </div>
+    </div>
+    <h1>Privacy Policy <span>·</span> 개인정보처리방침</h1>
+    <p class="lead">CleanLink Local strips tracking parameters from links locally in your browser. It collects no data, sends no data, and has no access to websites.</p>
+    <div class="chips">
+      <span class="chip warn">Version 0.1.1</span>
+      <span class="chip warn">Last updated: 2026-12-26</span>
+      <span class="chip ok">No data collected</span>
+      <span class="chip ok">Zero network requests</span>
+      <span class="chip ok">Zero site access</span>
+      <span class="chip">No account</span>
+    </div>
+    <nav class="langnav" aria-label="Language">
+      <a href="#english">English</a>
+      <a href="#korean">한국어</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="facts" aria-label="Key facts">
+    <div class="fact"><div class="k">Data collected</div><div class="v teal">None</div><div class="d">No personal data, history, page content or clipboard</div></div>
+    <div class="fact"><div class="k">Data transmitted</div><div class="v teal">None</div><div class="d">0 network requests · no server · no analytics</div></div>
+    <div class="fact"><div class="k">Host permissions</div><div class="v teal">0</div><div class="d"><code>"host_permissions": []</code></div></div>
+  </div>
+
+  <!-- ============================== ENGLISH ============================== -->
+  <section class="doc" id="english" lang="en">
+    <div class="kicker">English</div>
+    <p class="updated">Effective / last updated: <strong>2026-12-26</strong> · Applies to CleanLink Local <strong>v0.1.1</strong> (Chrome Manifest V3, Chrome 109+).</p>
+
+    <h2><span class="num">1</span>Single purpose</h2>
+    <p>CleanLink Local removes known tracking parameters (such as <code>utm_*</code>, <code>fbclid</code>, <code>gclid</code>, <code>igsh</code>) from links the user chooses to copy or paste, so shared links are short and clean. By default it keeps affiliate links and affiliate tags (for example <code>NaPm</code>, <code>lptag</code>) intact; affiliate tags are removed only if the user explicitly turns the affiliate guard off.</p>
+
+    <h2><span class="num">2</span>Data we collect</h2>
+    <div class="callout"><b>None.</b> CleanLink Local does not collect, transmit, sell, share, or store any personal information, browsing history, page content, credentials, clipboard contents, or usage analytics. There is no server, no account, and no telemetry.</div>
+
+    <h2><span class="num">3</span>How the extension works</h2>
+    <ul>
+      <li>All URL cleaning happens locally in your browser with plain JavaScript (<code>src/cleaner.js</code>). There is no external API, no CDN, no remote code, and no analytics.</li>
+      <li>The extension makes <strong>zero network requests</strong>. Nothing you copy or paste leaves your device.</li>
+      <li>Site access is <strong>zero</strong>: <code>"host_permissions": []</code>. The extension does not inject scripts into pages and cannot read page contents.</li>
+      <li>Context-menu actions only receive the URL that Chrome passes to the clicked menu item (a link URL or the current page URL). That URL is cleaned in memory and written to the clipboard.</li>
+      <li>The popup reads the URL of the <strong>active tab only when you open the popup</strong> (granted by <code>activeTab</code>), to show the cleaned result for the current page.</li>
+      <li>The only setting — the affiliate link guard, on/off, default ON — is stored with <code>chrome.storage.local</code> on your own device. Nothing is synced or uploaded.</li>
+    </ul>
+
+    <h2><span class="num">4</span>Permissions explained</h2>
+    <table>
+      <thead><tr><th style="width:190px">Permission</th><th>Why it is used</th></tr></thead>
+      <tbody>
+        <tr><td><code>contextMenus</code></td><td>Adds <em>Clean Link Copy</em> (깨끗한 링크 복사) and <em>Clean Current URL Copy</em> (깨끗한 현재 주소 복사) to the right-click menu.</td></tr>
+        <tr><td><code>activeTab</code></td><td>Lets the popup read the active tab's URL when you open the popup. No site access until then.</td></tr>
+        <tr><td><code>clipboardWrite</code></td><td>Writes the cleaned link to your clipboard when you click copy or a context-menu item.</td></tr>
+        <tr><td><code>offscreen</code></td><td>Runs a tiny hidden document (<code>offscreen.html</code>) that writes to the clipboard from the context menu without injecting scripts into pages. It is closed after the copy.</td></tr>
+        <tr><td><code>storage</code></td><td>Stores the affiliate-guard setting locally (<code>chrome.storage.local</code>).</td></tr>
+        <tr><td>Host permissions</td><td><strong>None — 0.</strong> <code>"host_permissions": []</code></td></tr>
+      </tbody>
+    </table>
+
+    <h2><span class="num">5</span>Clipboard</h2>
+    <p>CleanLink Local only <strong>writes</strong> to the clipboard (the cleaned URL) when you explicitly click a copy button or a context-menu item. It never reads your clipboard automatically and never transmits what is on it.</p>
+
+    <h2><span class="num">6</span>Affiliate links</h2>
+    <p>By default the <strong>affiliate link guard is ON</strong>: known affiliate redirect hosts (<code>link.coupang.com</code>, <code>click.linkprice.com</code>, <code>brandconnect.naver.com</code>) and affiliate tag parameters (<code>NaPm</code>, <code>lptag</code>, <code>lptag_seq</code>, <code>lptag_flow</code>) are preserved so partner revenue tracking is not broken. You can turn the guard off in the popup or the options page to remove affiliate tags as well. This choice is stored only on your device.</p>
+
+    <h2><span class="num">7</span>Remote code &amp; third parties</h2>
+    <p>The extension contains <strong>no remote code</strong> and loads no scripts, styles, fonts, or images from the internet. There are no third parties: no data is shared because no data leaves your device.</p>
+
+    <h2><span class="num">8</span>Children's privacy</h2>
+    <p>The extension does not knowingly collect any data from anyone, including children.</p>
+
+    <h2><span class="num">9</span>Changes to this policy</h2>
+    <p>Any future change will be published in this document with an updated date. If a future version were ever to add optional network features, they would be opt-in and disclosed here first; the current 0.1.1 release has none.</p>
+
+    <h2><span class="num">10</span>Contact</h2>
+    <p>Questions about this policy or the extension:</p>
+    <div class="contact"><span>Email</span><a href="mailto:elegant.lies.k@gmail.com">elegant.lies.k@gmail.com</a></div>
+  </section>
+
+  <!-- ============================== 한국어 ============================== -->
+  <section class="doc" id="korean" lang="ko">
+    <div class="kicker">한국어</div>
+    <p class="updated">시행일·최종 수정일: <strong>2026-12-26</strong> · CleanLink Local <strong>v0.1.1</strong> (Chrome Manifest V3, Chrome 109 이상) 기준.</p>
+
+    <h2><span class="num">1</span>단일 목적</h2>
+    <p>CleanLink Local은 사용자가 복사하거나 붙여넣은 링크에서 알려진 추적 파라미터(<code>utm_*</code>, <code>fbclid</code>, <code>gclid</code>, <code>igsh</code> 등)를 제거해 간결한 링크로 만들어 주는 확장 프로그램입니다. 제휴 링크와 제휴 태그(<code>NaPm</code>, <code>lptag</code> 등)는 기본적으로 보존하며, 사용자가 설정에서 제휴 가드를 직접 끈 경우에만 함께 제거합니다.</p>
+
+    <h2><span class="num">2</span>수집하는 정보</h2>
+    <div class="callout"><b>없음.</b> 개인정보, 방문 기록, 페이지 내용, 자격 증명, 클립보드 내용, 사용 통계를 수집·전송·판매·공유·저장하지 않습니다. 서버도 계정도 없습니다.</div>
+
+    <h2><span class="num">3</span>동작 방식</h2>
+    <ul>
+      <li>모든 링크 정리는 브라우저 안의 순수 자바스크립트(<code>src/cleaner.js</code>)로 로컬에서만 이뤄집니다. 외부 API, CDN, 원격 코드, 분석 도구가 없습니다.</li>
+      <li><strong>외부 네트워크 요청 0건.</strong> 복사하거나 붙여넣은 링크가 기기를 벗어나지 않습니다.</li>
+      <li><strong>사이트 접근 권한 0개</strong>(<code>"host_permissions": []</code>). 페이지에 스크립트를 주입하지 않고 페이지 내용을 읽지 않습니다.</li>
+      <li>우클릭 메뉴는 Chrome이 전달한 링크 주소(또는 현재 페이지 주소)만 받아 메모리에서 정리한 뒤 클립보드에 씁니다.</li>
+      <li>팝업은 사용자가 팝업을 <strong>열 때만</strong> <code>activeTab</code>으로 현재 탭 주소를 읽어 결과를 보여 줍니다.</li>
+      <li>유일한 설정(제휴 링크 보존 가드, 기본 ON)은 <code>chrome.storage.local</code>에 이 기기에만 저장됩니다. 동기화·업로드하지 않습니다.</li>
+    </ul>
+
+    <h2><span class="num">4</span>권한 설명</h2>
+    <table>
+      <thead><tr><th style="width:190px">권한</th><th>사용 이유</th></tr></thead>
+      <tbody>
+        <tr><td><code>contextMenus</code></td><td>우클릭 메뉴에 “깨끗한 링크 복사”, “깨끗한 현재 주소 복사”를 추가합니다.</td></tr>
+        <tr><td><code>activeTab</code></td><td>팝업을 열 때 현재 탭 주소를 읽어 정리 결과를 보여 주기 위해서만 사용합니다. 그 전에는 사이트 접근 권한이 없습니다.</td></tr>
+        <tr><td><code>clipboardWrite</code></td><td>복사 버튼이나 우클릭 메뉴를 눌렀을 때 정리된 링크를 클립보드에 씁니다.</td></tr>
+        <tr><td><code>offscreen</code></td><td>페이지에 스크립트를 주입하지 않고 우클릭 메뉴에서 클립보드에 쓰기 위한 숨겨진 문서(<code>offscreen.html</code>)를 잠시 만듭니다. 복사 후 닫습니다.</td></tr>
+        <tr><td><code>storage</code></td><td>제휴 가드 설정을 기기에 로컬로 저장합니다(<code>chrome.storage.local</code>).</td></tr>
+        <tr><td>호스트 권한</td><td><strong>없음 — 0개.</strong> <code>"host_permissions": []</code></td></tr>
+      </tbody>
+    </table>
+
+    <h2><span class="num">5</span>클립보드</h2>
+    <p>복사 버튼이나 우클릭 메뉴를 눌렀을 때 정리된 주소를 클립보드에 <strong>쓰기만</strong> 합니다. 클립보드를 자동으로 읽지 않으며 어디에도 전송하지 않습니다.</p>
+
+    <h2><span class="num">6</span>제휴 링크</h2>
+    <p>기본값은 <strong>제휴 링크 보존 가드 ON</strong>입니다. 알려진 제휴 리다이렉트 호스트(<code>link.coupang.com</code>, <code>click.linkprice.com</code>, <code>brandconnect.naver.com</code>)와 제휴 태그 파라미터(<code>NaPm</code>, <code>lptag</code>, <code>lptag_seq</code>, <code>lptag_flow</code>)를 보존해 제휴 수익 추적이 끊기지 않게 합니다. 팝업이나 설정 페이지에서 가드를 끄면 제휴 태그까지 제거되며, 이 선택은 기기에만 저장됩니다.</p>
+
+    <h2><span class="num">7</span>원격 코드·제3자</h2>
+    <p>이 확장 프로그램은 <strong>원격 코드가 없고</strong> 인터넷에서 스크립트·스타일·폰트·이미지를 불러오지 않습니다. 제3자에게 제공하는 데이터도 없습니다. 데이터가 기기를 떠나지 않기 때문입니다.</p>
+
+    <h2><span class="num">8</span>아동의 개인정보</h2>
+    <p>아동을 포함한 누구의 데이터도 수집하지 않습니다.</p>
+
+    <h2><span class="num">9</span>방침 변경</h2>
+    <p>변경 사항이 생기면 이 문서에 수정일과 함께 게시합니다. 향후 버전에서 선택적 네트워크 기능이 추가된다면 먼저 여기에 고지하고 기본값은 꺼짐(옵트인)으로 둡니다. 현재 0.1.1 버전에는 그러한 기능이 없습니다.</p>
+
+    <h2><span class="num">10</span>문의</h2>
+    <p>이 방침 또는 확장 프로그램에 관한 문의:</p>
+    <div class="contact"><span>이메일</span><a href="mailto:elegant.lies.k@gmail.com">elegant.lies.k@gmail.com</a></div>
+  </section>
+
+  <footer class="foot">
+    <a class="top" href="#top">↑ Back to top · 맨 위로</a><br>
+    CleanLink Local v0.1.1 · © 2026 NaHonZa · This page is a single self-contained HTML file: no scripts, no external requests.<br>
+    이 페이지는 스크립트와 외부 요청이 없는 단일 HTML 파일입니다.
+  </footer>
+</main>
+
+</body>
+</html>
